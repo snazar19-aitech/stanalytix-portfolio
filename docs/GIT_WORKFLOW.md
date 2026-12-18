@@ -1,6 +1,6 @@
 # STANALYTIX — Git Workflow
 
-**Версия:** 0.1 · Предложение к согласованию (2026-12-18)
+**Версия:** 0.2 · Предложение к согласованию (2026-12-18)
 
 ## Цель
 
@@ -10,7 +10,7 @@
 
 - GitHub: `snazar19-aitech/stanalytix-portfolio` — источник истины для кода и публичной документации.
 - Production: `main` → Cloudflare Pages → https://portfolio.stanalytix.com (согласно README проекта).
-- Preview: отдельный деплой рабочей ветки через Cloudflare Pages, если разрешён в настройках проекта. Доступность Preview необходимо проверить.
+- Preview: отдельный деплой рабочей ветки через Cloudflare Pages, если разрешён в настройках проекта. На ветке `docs/git-workflow` первый Preview успешно развёрнут 2026-12-18: https://docs-git-workflow.stanalytix-portfolio.pages.dev (проверка Cloudflare Pages — success).
 - Редакторы: VS Code (удалённый GitHub Repositories), github.dev или ChatGPT/Codex. Для запуска и тестов — облачная среда или локальная рабочая копия по необходимости.
 
 ## Ветки
@@ -58,6 +58,6 @@
 - [x] Отдельный доступ к коду из VS Code.
 - [ ] Согласование стратегии ветвления и документации.
 - [ ] Проверка/настройка правил защиты main.
-- [ ] Проверка Cloudflare Preview.
+- [x] Проверка автоматического развёртывания Cloudflare Preview (визуальное тестирование отдельно).
 - [ ] Автоматизированные проверки GitHub Actions.
 - [ ] Backlog доработок и реестр артефактов.
